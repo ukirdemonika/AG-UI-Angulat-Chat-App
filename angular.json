@@ -60,10 +60,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "ag-ui-angular-demo:build:production"
+              "buildTarget": "ag-ui-angular-demo:build:production"
             },
             "development": {
-              "browserTarget": "ag-ui-angular-demo:build:development"
+              "buildTarget": "ag-ui-angular-demo:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -71,7 +71,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "ag-ui-angular-demo:build"
+            "buildTarget": "ag-ui-angular-demo:build"
           }
         },
         "test": {
