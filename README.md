@@ -1,6 +1,10 @@
 # AG-UI-Angulat-Chat-App
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.0.0.
+This project uses [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+
+## Prerequisites
+
+Use Node.js `^22.22.3`, `^24.15.0`, or `>=26.0.0`.
 
 ## Development server
 
